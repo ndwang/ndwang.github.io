@@ -27,7 +27,7 @@ test("posts retain video embeds, expandable code, and benchmark tables", async (
   assert.ok(!physics.html.includes("{%"));
 });
 
-test("projects retain URLs, image, embedded translator, and privacy anchor", async () => {
+test("projects retain URLs, image, retired translator, and privacy anchor", async () => {
   const projects = await getProjects();
   assert.equal(projects.length, 3);
   assert.deepEqual(projects.map((project) => project.url).sort(), ["/projects/Bmad-bot/", "/projects/Bmad2Scibmad/", "/projects/spacecharge.jl/"]);
@@ -36,7 +36,8 @@ test("projects retain URLs, image, embedded translator, and privacy anchor", asy
   assert.ok(bot.html.includes('src="/assets/img/Bmad-bot-red.png"'));
   assert.ok(bot.html.includes('id="privacy"'));
   assert.ok(bot.headings.some((heading) => heading.slug === "privacy"));
-  assert.ok(translator.html.includes('src="https://bmad2scibmad.com"'));
+  assert.ok(translator.html.includes("The hosted translator has been retired"));
+  assert.ok(!translator.html.includes("<iframe"));
   assert.ok(translator.html.includes('class="block-warning"'));
   assert.ok(!translator.html.includes("{:"));
 });
