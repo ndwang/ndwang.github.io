@@ -8,11 +8,11 @@ importance: 1
 category: tools
 ---
 
+**The hosted translator has been retired and no longer accepts uploads.**
+
 SciBmad is a next-generation open-source accelerator physics simulation software under active development at Cornell University. As the package matures and people are starting to try it out, I developed this web service to assist colleagues in converting Bmad lattices into the new format.
 
 This tool runs the translation program in the Bmad distribution. You can find the source code [here](https://github.com/bmad-sim/bmad-ecosystem/blob/main/util_programs/bmad_to_scibmad/bmad_to_scibmad.f90). I hosted it as a cloud service so colleagues could use the translator without installing the full Bmad distribution.
-
-The hosted translator has been retired and no longer accepts uploads.
 
 > ##### WARNING
 >
